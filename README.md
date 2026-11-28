@@ -25,12 +25,3 @@ Pin names follow the board silkscreen (USB-C side to antenna):
 | B | 3V3, GND, D15, D2, D4, RX2, TX2, D5, D18, D19, D21, RX0, TX0, D22, D23 |
 
 The board dimensions come from the supplied measurements; header spacing comes from the STEP model. Connector names and order were matched to the photos. Check the part in Fritzing and verify it against your exact board before using it in a final design.
-
-## بالعربية
-
-قطعة Fritzing مخصصة للوحة ESP32 DevKit ذات 30 دبوساً. تشمل مناظر Breadboard وSchematic وPCB.
-
-- [تنزيل ملف Fritzing (.fzpz)](https://github.com/Allam-mk/esp32-30-pin/raw/refs/heads/main/ESP32-30pin-Custom.fzpz)
-- [تنزيل ملف STEP للمصدر الهندسي](https://github.com/Allam-mk/esp32-30-pin/raw/refs/heads/main/ESP32-30pin.step)
-
-استورد ملف .fzpz إلى مكتبة الأجزاء في Fritzing. أبعاد اللوحة 51.60 × 28.55 مم، وخطوة الأرجل 2.54 مم، والمسافة بين مركزي الصفين 25.40 مم حسب ملف STEP. راجع ترتيب أسماء الأرجل على لوحتك قبل استخدام القطعة في تصميم نهائي.
