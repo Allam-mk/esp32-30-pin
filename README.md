@@ -4,7 +4,7 @@ Custom Fritzing part for the ESP32 DevKit-style board shown in the project photo
 
 ## Download
 
-[Download the Fritzing part (.fzpz)](https://github.com/Allam-mk/esp32-30-pin/raw/refs/heads/main/ESP32-30-Pin.fzpz)
+[Download the Fritzing part (.fzpz)](https://github.com/Allam-mk/esp32-30-pin/raw/refs/heads/main/ESP32-30pin-Custom.fzpz)
 
 Import the .fzpz file into Fritzing's Parts Library. The part includes Breadboard, Schematic, and PCB views.
 
@@ -31,6 +31,6 @@ The board dimensions come from the supplied measurements. Header spacing was tak
 
 قطعة Fritzing مخصصة للوحة ESP32 DevKit ذات 30 دبوساً. تشمل مناظر Breadboard وSchematic وPCB.
 
-**[نزّل ملف القطعة مباشرة](https://github.com/Allam-mk/esp32-30-pin/raw/refs/heads/main/ESP32-30-Pin.fzpz)**، ثم استورده إلى مكتبة الأجزاء في Fritzing.
+[نزّل ملف القطعة مباشرة](https://github.com/Allam-mk/esp32-30-pin/raw/refs/heads/main/ESP32-30pin-Custom.fzpz)، ثم استورده إلى مكتبة الأجزاء في Fritzing.
 
 الأبعاد: 51.60 × 28.55 مم. خطوة الأرجل: 2.54 مم. المسافة بين مركزي الصفين: 25.40 مم حسب ملف STEP. راجع أسماء الأرجل المطبوعة على لوحتك قبل استخدام القطعة في تصميم نهائي.
